@@ -2,6 +2,8 @@
 A camera mode where the camera stays stationary relative to various frames of reference.
 The direction the camera points depends on what target is assigned.
 
+--- under construction ---
+
 ## Reference Frames / Maintaining Velocity
 - World reference frame relative to the planet.
 - World reference frame relative to the vessel.
@@ -15,4 +17,9 @@ The direction the camera points depends on what target is assigned.
 
 ## Target Selection
 - ...
---- under construction ---
+
+## Controls
+### Mouse Controls
+- ...
+### Keyboard Controls
+- ...
