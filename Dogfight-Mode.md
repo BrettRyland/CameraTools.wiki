@@ -11,3 +11,9 @@ A camera mode that follows the active vessel around and points the camera in the
 
 ## MouseAimFlight Integration
 - If the MouseAimFlight mod is installed, then this will be detected and the way that MouseAimFlight sets the target direction gets adjusted to be more suitable for combat.
+
+## Controls
+### Mouse Controls
+- Free-look mode by holding the right mouse button.
+### Keyboard Controls
+- ...
