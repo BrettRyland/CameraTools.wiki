@@ -16,4 +16,17 @@ A camera mode that follows the active vessel around and points the camera in the
 ### Mouse Controls
 - Free-look mode by holding the right mouse button.
 ### Keyboard Controls
-- ...
+- Default Keys (on the keypad) for "free-move":
+
+| Direction | Key | Affects |
+| --------- | --- | ------- |
+| Up        | [7] | Offset Y |
+| Down      | [1] | Offset Y |
+| Left      | [4] | Offset X |
+| Right     | [5] | Offset X |
+| Forward   | [8] | Distance |
+| Backward  | [5] | Distance |
+| Zoom In   | [9] | Zoom / FOV |
+| Zoom Out  | [3] | Zoom / FOV |
+
+- Free-move mode can either be "Position", where the position changes with each input, or "Speed", where the position changes continually at the current speed and input adjusts the speed.
